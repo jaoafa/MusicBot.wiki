@@ -1,4 +1,5 @@
 `/link`: 実行者のDiscordアカウントとMinecraftアカウントを連携します。  
+詳細な説明: [Discord#7. Minecraftアカウントとリンクしましょう。 - jao Minecraft Server 公式サイト](https://jaoafa.com/community/discord#7. Minecraftアカウントとリンクしましょう。)
 `/list`: サーバにいるプレイヤーを表示します。  
 `/getvote`: minecraft.jpでのjao Minecraft Serverの順位を表示します。  
 `/getvote` <address|name|rank> <DATA>: minecraft.jpでの他サーバの順位を表示します。  
